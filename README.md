@@ -7,6 +7,7 @@ Agent skills for 3D printing workflows. Works with Claude (Claude Code, Claude a
 | Skill | What it does |
 | --- | --- |
 | [no-ams-split](no-ams-split/SKILL.md) | Converts a multicolor (AMS) model into single-color parts that print without an AMS and fit together. Picks joints and clearances, lays out one plate per color, and flags parts that will be hard to support. |
+| [layered-relief-prints](layered-relief-prints/SKILL.md) | My preferences for layered relief prints (signs, wall art, characters, animals) built from an image mockup: stacked-color depth, glue-in pockets, and how to split and hang pieces bigger than the plate. |
 
 ## Install
 
